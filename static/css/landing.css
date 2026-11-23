@@ -1,5 +1,4 @@
-{% load static %}
-@import url("{% static 'css/default.css' %}");
+@import url("./default.css");
 
 body {
     width: 100%;
