@@ -11,7 +11,7 @@ from .services import get_attendance_status
 @login_required
 def attendance_view(request):
     attendance_events = AttendanceEvent.objects.filter(user=request.user).order_by("-occurred_at")[:10]
-    return render(request, "attendance/test.html", {"attendance_events": attendance_events})
+    return render(request, "attendance/attendance.html", {"attendance_events": attendance_events})
 
 @login_required
 def event_create_view(request):
