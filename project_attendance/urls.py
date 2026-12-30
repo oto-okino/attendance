@@ -22,4 +22,5 @@ urlpatterns = [
     path('', include('accounts.urls')),
     path('', include('dashboard.urls')),
     path("attendance/", include("attendance.urls")),
+    path("media/organizations/", include("organizations.urls")),
 ]

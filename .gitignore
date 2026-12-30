@@ -15,6 +15,7 @@ venv/
 
 # ユーザーがアップロードしたファイル
 media/
+media/*
 
 # collectstaticで生成されるファイル
 staticfiles/

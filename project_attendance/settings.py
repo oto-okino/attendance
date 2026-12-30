@@ -45,7 +45,7 @@ INSTALLED_APPS = [
     'accounts',
     'dashboard',
     'attendance',
-    'organizations'
+    'organizations',
 ]
 
 MIDDLEWARE = [
@@ -129,6 +129,9 @@ STATIC_URL = "static/"
 STATICFILES_DIRS = [BASE_DIR / "static"]
 
 STATIC_ROOT = BASE_DIR / "staticfiles"
+
+MEDIA_ROOT = os.getenv('MEDIA_ROOT')
+MEDIA_URL = "/media/"
 
 STORAGES = {
     "default": {

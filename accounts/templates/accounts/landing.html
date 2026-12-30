@@ -5,7 +5,7 @@
     <h1 class="title cal-sans-regular">Attendance</h1>
     <div class="organization-name noto-sans font-weight-bold">For 串かつ もんじゃ ひまわり</div>
     <div class="organization-icon">
-        <img src="{% static 'img/organizations/organization.png' %}" alt="Organization Icon" class="organization-icon-image">
+        <img src="{% url 'organization_icon' filename="organization.png" %}" alt="Organization Icon" class="organization-icon-image">
     </div>
     <a class="button noto-sans font-weight-medium" href="{% url 'login' %}">ログイン</a>
     <a class="button noto-sans font-weight-medium" href="{% url 'signup' %}">新規登録</a>

@@ -10,6 +10,7 @@ class Organization(models.Model):
     contact_phone = models.CharField(max_length=30, blank=True, null=True)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
+    icon = models.ImageField(upload_to="organizations/", blank=True)
 
 class Workplace(models.Model):
     workplace_id = models.CharField(max_length=255, unique=True)
