@@ -51,10 +51,11 @@ main {
     align-items: center;
     justify-content: center;
     box-shadow: 0 8px 16px rgba(0,0,0,0.28);
+    padding: 3rem;
 }
 
-.container > div{
-    width: 400px;
+.container > .login-form-container, .container > .signup-form-container {
+    width: 100%;
 }
 
 .title {
@@ -180,7 +181,7 @@ main {
         max-height: 600px;
     }
 
-    .container > div{
+    .container > .login-form-container, .container > .signup-form-container {
         width: 100%;
     }
 
