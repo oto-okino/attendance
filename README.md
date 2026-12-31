@@ -27,3 +27,7 @@ Azure App Service を利用した勤怠管理 Web アプリ
 - シフト申請
 - QR コードによる打刻
 - ダッシュボードでの労働時間確認、給与概算
+
+## Third-party resources
+- [Material Symbols](https://fonts.google.com/icons)
+  by Google — Apache License 2.0
