@@ -2,7 +2,7 @@
 {% block title %}打刻{% endblock %}
 {% block content %}
     <h1>打刻</h1>
-    <p>{{ user.username }} <span id="working-indicator" class="working-indicator">出勤中</span></p>
+    <p><span id="working-indicator" class="working-indicator">出勤中</span></p>
     <form method="post" action="{% url 'event_create' %}">
         {% csrf_token %}
         <input type="hidden" name="event_type" value="clock_in">
@@ -34,5 +34,4 @@
             {% endfor %}
         </tbody>
     </table>
-    <a href="{% url 'dashboard' %}">ダッシュボード</a>
 {% endblock %}
