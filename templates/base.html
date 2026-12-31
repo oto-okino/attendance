@@ -48,15 +48,45 @@
     </style>
 </head>
 <body>
-    <main>
-        {% block content %}
-        {% endblock %}
+    <header class="header">
+        <div class="header-container">
+            <div class="header-title cal-sans-regular"><a href="{% url 'dashboard' %}">Attendance</a></div>
+            <div class="user-info">
+                <div class="user-name">{{ user.username}}</div>
+                <div class="user-icon">
+                    <img src="{% static 'images/person_24dp_666666.png' %}" alt="ユーザー アイコン">
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="main-content">
+        <div class="content-container">
+            {% block header %}
+            {% endblock %}
+            {% block content %}
+            {% endblock %}
+        </div>
     </main>
-    <nav>
-        <a href="{% url 'dashboard' %}">ホーム</a>
-
+    <nav class="sp-bottom-nav">
+        <a href="{% url 'dashboard' %}">
+            <img src="{% static 'icons/home_24dp_F8F8F8.svg' %}" alt="ホーム">
+            <span>ホーム</span>
+        </a>
+        <a href="{% url 'dashboard' %}">
+            <img src="{% static 'icons/calendar_month_24dp_F8F8F8.svg' %}" alt="シフト">
+            <span>シフト</span>
+        </a>
         <a href="{% url 'attendance' %}">
-            打刻
+            <img src="{% static 'icons/schedule_24dp_F8F8F8.svg' %}" alt="打刻">
+            <span>打刻</span>
+        </a>
+        <a href="{% url 'dashboard' %}">
+            <img src="{% static 'icons/currency_yen_24dp_F8F8F8.svg' %}" alt="給料計算">
+            <span>給料</span>
+        </a>
+        <a href="{% url 'dashboard' %}">
+            <img src="{% static 'icons/menu_24dp_F8F8F8.svg' %}" alt="メニュー">
+            <span>メニュー</span>
         </a>
     </nav>
     {% block scripts %}

@@ -40,21 +40,6 @@ main {
     z-index: 1;
 }
 
-.noto-sans-regular {
-  font-family: var(--default-font-family);
-  font-optical-sizing: auto;
-  font-weight: var(--font-weight-normal);
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
-}
-
-.cal-sans-regular {
-  font-family: "Cal Sans", sans-serif;
-  font-weight: var(--font-weight-normal);
-  font-style: normal;
-}
-
 .container {
     position: relative;
     z-index: 2;
