@@ -174,6 +174,18 @@ main {
     text-decoration: underline;
 }
 
+.button.signup {
+    color: var(--color-main);
+    background-color: var(--color-white);
+    border: 2px solid var(--color-main);
+}
+
+.button.signup:hover {
+  color: var(--color-main-shadow);
+  background-color: var(--color-white-shadow);
+  border: 2px solid var(--color-main-shadow);
+}
+
 @media (max-width: 576px) {
     .container {
         width: 100%;

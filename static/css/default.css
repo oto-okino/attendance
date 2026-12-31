@@ -90,6 +90,7 @@ code {
   font-size: var(--font-size-lg);
   color: var(--color-white);
   background-color: var(--color-main);
+  border: 2px solid var(--color-main);
   border-radius: var(--radius-full);
   transition: all 0.3s ease;
 }
@@ -97,6 +98,7 @@ code {
 .button:hover {
   color: var(--color-white-shadow);
   background-color: var(--color-main-shadow);
+  border: 2px solid var(--color-main-shadow);
 }
 
 .header {
