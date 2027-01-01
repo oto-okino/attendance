@@ -7,14 +7,19 @@
     --radius-full: 9999px;
     --font-sans-default: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --border-width-hairline: .5px;
-    --color-black: #333;
     --color-white: #FFF;
     --color-white-shadow: #999;
+    --color-gray: #666;
+    --color-black: #333;
     --color-off-white: #f8f8f8;
     --color-main: #7a38ffff;
     --color-main-shadow: #4300b8ff;
-    --color-main-bg: #7048D8;
+    --color-main-secondary: #b487fa;
+    --color-main-tertiary: #6440be;
+    --color-main-bg: #e1d2fa;
+    --color-main-bg-secondary: #f4edff;
     --color-code-gray: #666;
+    --color-box-shadow: rgba(0, 0, 0, 0.28);
 
     /* Font Sizes */
     --font-size-xs: 0.65rem;
@@ -106,14 +111,16 @@ code {
   left: 0;
   top: 0;
   width: 100%;
-  background-color: var(--color-main-bg);
+  background-color: var(--color-main-bg-secondary);
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: center; 
-  color: var(--color-white);
   padding: 0 1rem;
   height: var(--header-height);
+  /* border-bottom: 1px solid var(--color-white-shadow); */
+  box-shadow: 0 2px 4px var(--color-box-shadow);
+  z-index: 1000;
 }
 
 .header-container {
@@ -126,8 +133,8 @@ code {
 
 .header-title {
   font-size: var(--font-size-2xl);
-  color: var(--color-white);
   font-weight: var(--font-weight-bold);
+  color: var(--color-main);
 }
 
 .user-info {
@@ -138,7 +145,7 @@ code {
 
 .user-name {
   font-size: var(--font-size-base);
-  color: var(--color-white);
+  color: var(--color-black);
   font-weight: var(--font-weight-normal);
 }
 
@@ -168,11 +175,13 @@ code {
     left: 0;
     bottom: 0;
     width: 100%;
-    background-color: var(--color-main-bg);
+    background-color: var(--color-main-bg-secondary);
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+    border-top: 2px solid var(--color-main);
+    box-shadow: 0 -2px 4px var(--color-box-shadow);
   }
 
   .sp-bottom-nav > a {
@@ -180,11 +189,15 @@ code {
     display: flex;
     flex-direction: column;
     align-items: center;
+    /* background-color: var(--color-main-bg); */
+    /* margin: 0 0.25rem; */
+    /* border-radius: var(--radius-full); */
+    /* padding: 0.25rem 0; */
   }
 
   .sp-bottom-nav > a > span {
     margin-top: calc(var(--font-size-xs) / 2);
     font-size: var(--font-size-xs);
-    color: var(--color-white);
+    color: var(--color-main);
   }
 }
