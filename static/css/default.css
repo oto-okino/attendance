@@ -197,6 +197,11 @@ code {
     background-color: var(--color-main-bg);
   }
 
+  .sp-bottom-nav > a > img {
+    width: 24px;
+    height: 24px;
+  }
+
   .sp-bottom-nav > a > span {
     margin-top: calc(var(--font-size-xs) / 2);
     font-size: var(--font-size-xs);
