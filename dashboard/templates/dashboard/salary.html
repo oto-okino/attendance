@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}給料{% endblock %}
+{% block content %}
+<h1>給料</h1>
+<div><span id="working-indicator" class="working-indicator"></span></div>
+<div>
+    <a href="{% url 'logout' %}">ログアウト</a>
+</div>
+{% endblock %}

@@ -23,4 +23,7 @@ urlpatterns = [
     path('', include('dashboard.urls')),
     path("attendance/", include("attendance.urls")),
     path("media/organizations/", include("organizations.urls")),
+    path('shifts/', include('dashboard.urls')),
+    path('salary/', include('dashboard.urls')),
+    path('menu/', include('dashboard.urls')),
 ]
