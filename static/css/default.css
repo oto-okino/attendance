@@ -19,7 +19,7 @@
     --color-main-bg: #e1d2fa;
     --color-main-bg-secondary: #f4edff;
     --color-code-gray: #666;
-    --color-box-shadow: rgba(0, 0, 0, 0.28);
+    --color-box-shadow: rgba(0, 0, 0, 0.1);
 
     /* Font Sizes */
     --font-size-xs: 0.65rem;
@@ -180,7 +180,6 @@ code {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    border-top: 2px solid var(--color-main);
     box-shadow: 0 -2px 4px var(--color-box-shadow);
   }
 
@@ -189,15 +188,23 @@ code {
     display: flex;
     flex-direction: column;
     align-items: center;
-    /* background-color: var(--color-main-bg); */
-    /* margin: 0 0.25rem; */
-    /* border-radius: var(--radius-full); */
-    /* padding: 0.25rem 0; */
+    margin: 0 0.25rem;
+    border-radius: var(--radius-full);
+    padding: 0.25rem 0;
+  }
+
+  .sp-bottom-nav > a[aria-current="page"] {
+    background-color: var(--color-main-bg);
   }
 
   .sp-bottom-nav > a > span {
     margin-top: calc(var(--font-size-xs) / 2);
     font-size: var(--font-size-xs);
+    color: var(--color-white-shadow);
+  }
+  
+  .sp-bottom-nav > a[aria-current="page"] > span {
+    font-weight: var(--font-weight-bold);
     color: var(--color-main);
   }
 }
