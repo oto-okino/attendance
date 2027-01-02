@@ -1,0 +1,58 @@
+{% load static %}
+{% with current=request.resolver_match.url_name %}
+<nav class="sidebar-nav">
+    <div class="sidebar-menu">
+        <a href="{% url 'dashboard'%}" title="Attendance">
+            <img src="{% static 'icons/logo_attendance_24dp.svg' %}" alt="Attendance">
+            <span class="header-title cal-sans-regular">Attendance</span>
+        </a>
+        <a href="{% url 'dashboard' %}" {% if current == 'dashboard' %}aria-current="page"{% endif %} title="ホーム">
+            {% if current == 'dashboard' %}
+                <img src="{% static 'icons/home_24dp_7A38FF_FILL1_wght400_GRAD0_opsz24.svg' %}" alt="ホーム">
+            {% else %}
+                <img src="{% static 'icons/home_24dp_999_FILL0_wght400_GRAD0_opsz24.svg' %}" alt="ホーム">
+            {% endif %}
+            <span>ホーム</span>
+        </a>
+        <a href="{% url 'shifts' %}" {% if current == 'shifts' %}aria-current="page"{% endif %} title="シフト">
+            {% if current == 'shifts' %}
+                <img src="{% static 'icons/calendar_month_24dp_7A38FF_FILL1_wght400_GRAD0_opsz24.svg' %}" alt="シフト">
+            {% else %}
+                <img src="{% static 'icons/calendar_month_24dp_999_FILL0_wght400_GRAD0_opsz24.svg' %}" alt="シフト">
+            {% endif %}
+            <span>シフト</span>
+        </a>
+        <a href="{% url 'attendance' %}" {% if current == 'attendance' %}aria-current="page"{% endif %} title="打刻">
+            {% if current == 'attendance' %}
+                <img src="{% static 'icons/schedule_24dp_7A38FF_FILL1_wght400_GRAD0_opsz24.svg' %}" alt="打刻">
+            {% else %}
+                <img src="{% static 'icons/schedule_24dp_999_FILL0_wght400_GRAD0_opsz24.svg' %}" alt="打刻">
+            {% endif %}
+            <span>打刻</span>
+        </a>
+        <a href="{% url 'salary' %}" {% if current == 'salary' %}aria-current="page"{% endif %} title="給料計算">
+            {% if current == 'salary' %}
+                <img src="{% static 'icons/currency_yen_24dp_7A38FF_FILL1_wght400_GRAD0_opsz24.svg' %}" alt="給料計算">
+            {% else %}
+                <img src="{% static 'icons/currency_yen_24dp_999_FILL0_wght400_GRAD0_opsz24.svg' %}" alt="給料計算">
+            {% endif %}
+            <span>給料</span>
+        </a>
+        <a href="{% url 'menu' %}" {% if current == 'menu' %}aria-current="page"{% endif %} title="メニュー">
+            {% if current == 'menu' %}
+                <img src="{% static 'icons/menu_24dp_7A38FF_FILL1_wght400_GRAD0_opsz24.svg' %}" alt="メニュー">
+            {% else %}
+                <img src="{% static 'icons/menu_24dp_999_FILL0_wght400_GRAD0_opsz24.svg' %}" alt="メニュー">
+            {% endif %}
+            <span>メニュー</span>
+        </a>
+    </div>
+
+    <div class="user-info">
+        <div class="user-name">{{ user.username}}</div>
+        <div class="user-icon">
+            <img src="{% static 'images/person_24dp_666666.png' %}" alt="ユーザー アイコン">
+        </div>
+    </div>
+</nav>
+{% endwith %}

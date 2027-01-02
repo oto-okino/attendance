@@ -1,0 +1,12 @@
+{% load static %}
+<header class="header">
+    <div class="header-container">
+        <div class="header-title cal-sans-regular"><a href="{% url 'dashboard' %}">Attendance</a></div>
+        <div class="user-info">
+            <div class="user-name">{{ user.username}}</div>
+            <div class="user-icon">
+                <img src="{% static 'images/person_24dp_666666.png' %}" alt="ユーザー アイコン">
+            </div>
+        </div>
+    </div>
+</header>
